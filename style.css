@@ -1430,3 +1430,4 @@ button, input, select, textarea { font: inherit; color: inherit; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+.speaking-soon { padding-bottom: var(--section-y); }
