@@ -28,7 +28,7 @@ Gallery photos come in two sizes, `portfolio/name.jpg` for the page and
 | portfolio/park-jam-cover, park-jam-1, 2, 4, 5, 7, 8, 9 | Parkjam/ (DSC_3690, DSC_1471, TCM-…, tcm-jpg-…) | Tom Clare |
 | gallery-aerial-drop.jpg | (portfolio page link preview) | David Sodomka |
 | portfolio/park-jam-6 | Parkjam/Parkjam 5.jpg | M.G.Karsten |
-| portfolio/lapland-* (cover, 1–8) | Norway Northern/ | David Sodomka |
+| portfolio/lapland-* (cover, 1–10) | Norway Northern/ (2026 mission: AE9A…, DJI_2026…) | David Sodomka |
 | portfolio/iceland-* (cover, 1–7, 9) | Iceland/ | John Haines |
 | portfolio/iceland-8 | Iceland/Iceland.jpg | Mirto Menghetti |
 
@@ -42,3 +42,9 @@ Andy chose not to credit these personal photos:
 | journey-teenage.jpg | About page, Teenage years |
 | journey-flying-the-nest.jpg | About page, Flying the nest |
 | portfolio/park-jam-3 (IMG_1231.JPG) | Park Jam gallery, team photo |
+
+## Credit to confirm
+
+| Web file | Where it's used |
+|---|---|
+| portfolio/paddle-cymru-cover.jpg | Paddle Cymru page banner and portfolio card (squad photo, photographer unknown) |
